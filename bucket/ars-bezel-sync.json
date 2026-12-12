@@ -1,0 +1,22 @@
+{
+    "version": "1.0.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://arcade-files.arsinvictusmedia.com/sync/1.0.0/ars-bezel-sync_1.0.0_windows_amd64.zip",
+            "bin": [
+                "ars-bezel-sync.exe"
+            ],
+            "hash": "2d1bf2b222acc1788bf6254736a0018295cbfd1614c0061d31d033123f45d723"
+        },
+        "arm64": {
+            "url": "https://arcade-files.arsinvictusmedia.com/sync/1.0.0/ars-bezel-sync_1.0.0_windows_arm64.zip",
+            "bin": [
+                "ars-bezel-sync.exe"
+            ],
+            "hash": "29e73667244923d46bb7c2e7d8d3db1a44de7a4a2f271702e3cc8bf438b6bc2d"
+        }
+    },
+    "homepage": "https://arcade.arsinvictusmedia.com",
+    "license": "Freeware",
+    "description": "Installs the Ars Invictus Arcade bezel overlays into RetroArch or MAME"
+}
