@@ -1,19 +1,19 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "architecture": {
         "64bit": {
-            "url": "https://arcade-files.arsinvictusmedia.com/sync/1.0.0/ars-bezel-sync_1.0.0_windows_amd64.zip",
+            "url": "https://arcade-files.arsinvictusmedia.com/sync/1.0.1/ars-bezel-sync_1.0.1_windows_amd64.zip",
             "bin": [
                 "ars-bezel-sync.exe"
             ],
-            "hash": "2d1bf2b222acc1788bf6254736a0018295cbfd1614c0061d31d033123f45d723"
+            "hash": "1d87d0118ce4d806d2479f992dfd6a07207c687abc12bed62d3e1c1ba4105e8f"
         },
         "arm64": {
-            "url": "https://arcade-files.arsinvictusmedia.com/sync/1.0.0/ars-bezel-sync_1.0.0_windows_arm64.zip",
+            "url": "https://arcade-files.arsinvictusmedia.com/sync/1.0.1/ars-bezel-sync_1.0.1_windows_arm64.zip",
             "bin": [
                 "ars-bezel-sync.exe"
             ],
-            "hash": "29e73667244923d46bb7c2e7d8d3db1a44de7a4a2f271702e3cc8bf438b6bc2d"
+            "hash": "0fb367287774789cd15d326eecedf457b18856400371701c03918b945bdf419b"
         }
     },
     "homepage": "https://arcade.arsinvictusmedia.com",
